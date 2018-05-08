@@ -1,6 +1,7 @@
 
 
 Introduction:
+
      In this project I implemented "Simon Says" game using the Arduino. the game randomly lights up a sequence of LEDs. the user must repeat the sequence correctly to win the game. Dr. Cortesi gave us seven steps to complete this project, I went through all the seven steps and managed to implement the game using the Arduino kit.
 
 Issues page:
