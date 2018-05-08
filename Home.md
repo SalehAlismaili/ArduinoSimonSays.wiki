@@ -6,4 +6,4 @@ In the process of completing this project I ran into several problems. To begin 
 
 **How it works:**
 The game is simple and easy to play. at first, the red LED blinks indicating that the game started, the game will immediately start by lighting up one LED and gets harder each time the user inputs a correct sequence. if the user inputs the correct sequence the three LEDs will blink for a second and moves to a harder sequence. if the user inputs a wrong sequence the three LEDs will turn on will a unique sound indicating that the user inputted a wrong sequence. I attached some pictures of the game circuit that i designed below.
-![The Circuit](https://imgur.com/a/oKJVIn9)
+![](https://imgur.com/a/EHljmdG)
